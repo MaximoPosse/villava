@@ -1,0 +1,32 @@
+*{
+    margin: 40px;
+    padding: 40px;
+    background-color: black;
+    
+}
+
+.caja {
+    border-radius: 100px;
+    width: 100px;
+    height: 100px;
+    background: red;
+    position: relative;
+    animation: mover 1.5s infinite alternate;
+
+}
+
+@keyframes mover {
+    0%{
+        left: 40px;
+        background-color: red;
+    }
+    50% {
+        left: 650px;
+        background-color: green;
+    }
+    100%{
+        left: 1100;
+        background-color: blue;
+    }
+    
+}
